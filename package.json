@@ -55,7 +55,7 @@
     "ember-resolver": "^2.0.3",
     "ember-sparks-web": "0.1.0",
     "loader.js": "^4.0.10",
-    "markdown-it": "8.2.2"
+    "markdown-it": "14.2.0"
   },
   "engines": {
     "node": ">= 0.12.0"
